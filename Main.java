@@ -5,7 +5,7 @@ public class Main {
         int b = 20;
         int z;
 
-        z = a - b;
+        z = a * b;
         System.out.println(z) ;
     }
 }        
