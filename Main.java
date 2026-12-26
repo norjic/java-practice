@@ -3,9 +3,12 @@ public class Main {
 
         int a = 10;
         int b = 20;
+        int z;
 
-        int sum = a + b;
-
-        System.out.println("Addition = " + sum);
+        z = a - b;
+        System.out.println(z) ;
     }
-}
+}        
+
+
+    
