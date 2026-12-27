@@ -7,13 +7,13 @@ public class guessgame {
         Random random=new Random();
           
         int guess;
-        int attempts=0;
+        int attempts = 0;
         int randomnumber= random.nextInt(1,21);
 
      System.out.println(" play number guess game");
      System.out.println("number between 1-20");
      do{
-        System.out.print("Enter your guess number");
+        System.out.print("Enter your guess number: ");
         guess =sc.nextInt();
         attempts++;
 
@@ -30,7 +30,7 @@ public class guessgame {
 
      }while(guess !=randomnumber);
      
-     
+     System.out.println("total attempts: "+ attempts);
      
      
      sc.close();
